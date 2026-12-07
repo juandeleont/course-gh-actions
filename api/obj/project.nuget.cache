@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "MW61BQT4Pqo=",
+  "success": true,
+  "projectFilePath": "/Users/juan/dev/course-gh-actions/api/api.csproj",
+  "expectedPackageFiles": [
+    "/Users/juan/.nuget/packages/microsoft.aspnetcore.openapi/10.0.7/microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "/Users/juan/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "El paquete \"Microsoft.OpenApi\" 2.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "/Users/juan/dev/course-gh-actions/api/api.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/juan/dev/course-gh-actions/api/api.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
